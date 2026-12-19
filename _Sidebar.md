@@ -15,6 +15,7 @@
 
 - [[Index par mot-clé|Index-par-mot-cle]]
 - [[Mémo illustré Git|Git-illustre]]
+- [[Git pas à pas débutant|Git-pas-a-pas-debutant]]
 - [[Git et GitHub|Git-et-GitHub]]
 - [[CMake]]
 - [[Séance bonus Docker|Seance-bonus-Docker]]

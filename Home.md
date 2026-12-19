@@ -20,6 +20,7 @@ Bienvenue. Ce wiki rassemble ce qu'il faut pour travailler pendant le **mini-pro
 ## Les commandes
 
 - [[Mémo illustré Git et GitHub|Git-illustre]] : comprendre, avec des schémas du projet
+- [[Git pas à pas pour débutant|Git-pas-a-pas-debutant]] : du premier commit à la livraison, sans rien supposer
 - [[Git et GitHub|Git-et-GitHub]] : tout ce qu'on tape, dans l'ordre
 - [[CMake]] : configurer, compiler, tester
 - [[Séance bonus Docker|Seance-bonus-Docker]] : le serveur dans un conteneur (5 février)
